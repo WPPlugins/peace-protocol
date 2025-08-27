@@ -1536,7 +1536,7 @@ add_action('rest_api_init', function () {
             }
             
             $identity = array(
-                'site_url' => get_site_url(),
+                'site_url' => $federated_site,
                 'token' => $active_token
             );
             
@@ -1647,7 +1647,7 @@ function peaceprotocol_ajax_send_peace() {
     }
     
     $identity = array(
-        'site_url' => get_site_url(),
+        'site_url' => $federated_site,
         'token' => $active_token
     );
     
