@@ -2,21 +2,21 @@
 Contributors: wilcosky
 Tags: federation, peace, decentralized, security, cryptographic
 Requires at least: 6.0
-Tested up to: 6.8.2
+Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A secure, decentralized protocol for WordPress administrators to connect their sites and build a network of trust through cryptographic handshakes.
 
-== Description ==
-
-**Peace Protocol** enables WordPress site administrators to authenticate as their website and send cryptographically signed "peace" messages to other WordPress sites running the same protocol and/or indie auth.
-
 https://www.youtube.com/watch?v=GsbEmvPEzR8
 
-## 🔒 Security-First Design
+== Description ==
+
+**Peace Protocol** enables WordPress site administrators to authenticate as their website and send cryptographically signed "peace" messages to other WordPress sites running the same protocol. This creates a decentralized network where admins can establish trust relationships, share peace, and enable cross-site interactions.
+
+## 🔒 **Security-First Design**
 
 ### **Admin-Only Authentication**
 - **WordPress Administrators Only**: This plugin is designed exclusively for WordPress site administrators
@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=GsbEmvPEzR8
 - **Secure Storage**: Tokens are stored securely in WordPress options
 - **Expiring Authorization Codes**: Authorization codes expire after 5 minutes
 
-## 🌟 Key Features
+## 🌟 **Key Features**
 
 ### **Core Functionality**
 - **Send Peace**: Send cryptographically signed peace messages to other WordPress sites
@@ -77,7 +77,7 @@ https://www.youtube.com/watch?v=GsbEmvPEzR8
 - **IndieAuth Endpoints**: Full IndieAuth specification compliance with authorization and token endpoints
 - **PKCE Support**: Proof Key for Code Exchange for enhanced security
 
-## 🚀 How It Works
+## 🚀 **How It Works**
 
 ### **For WordPress Administrators**
 
@@ -86,7 +86,7 @@ https://www.youtube.com/watch?v=GsbEmvPEzR8
 3. **Send Peace**: Use the peace button to send cryptographically signed peace to other sites
 4. **Build Network**: Connect with other WordPress sites and build a network of trust
 
-## 🔐 Federated Login Process
+### **Federated Login Process**
 
 #### **Peace Protocol Authentication**
 1. **User from Site A** visits Site B and wants to comment
@@ -118,7 +118,7 @@ https://www.youtube.com/watch?v=GsbEmvPEzR8
 4. **Limited Permissions**: Federated users have minimal permissions and no admin access
 5. **Automatic Cleanup**: All federated data is removed on plugin uninstall
 
-## 🛡️ Security Considerations
+## 🛡️ **Security Considerations**
 
 ### **What This Plugin Does NOT Do**
 - ❌ **No Public User Registration**: Only WordPress administrators can use this plugin (federated users are created automatically after secure handshakes)
@@ -134,7 +134,7 @@ https://www.youtube.com/watch?v=GsbEmvPEzR8
 - ✅ **Automatic Cleanup**: All federated data is removed on uninstall
 - ✅ **Secure Token Management**: Tokens are cryptographically secure and can be rotated
 
-## 🌍 Internationalization
+## 🌍 **Internationalization**
 
 Peace Protocol is fully translation-ready and includes translations for:
 - English (default)
@@ -208,6 +208,11 @@ The plugin includes a comprehensive user banning system. You can ban users with 
 6. **User Banning**: Ban users with reason tracking and management
 
 == Changelog ==
+
+= 1.2.5 =
+* **Bug Fix**: Fixed "headers already sent" session warning that occurred when used alongside other plugins
+* **Session Security**: Improved session handling to prevent conflicts with AJAX and early-output plugins
+* **Compatibility**: Enhanced compatibility with other WordPress plugins that output content early in page load
 
 = 1.2.2 =
 * Adjustments to prepare for .org review
